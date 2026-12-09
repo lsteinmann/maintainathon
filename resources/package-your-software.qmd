@@ -88,7 +88,7 @@ There are some R-packages that you should be aware of, that help you immensely i
 
 -   [devtools](https://cran.r-project.org/package=devtools) - essentials for developing packages. 
 -   [roxygen2](https://cran.r-project.org/package=roxygen2) - Making it easy to have your (user facing) documentation we awesome. 
--   [testthat](https://cran.r-project.org/package=testthat) - essential for [testing your package](). #TODO how do i do internal link argh
+-   [testthat](https://cran.r-project.org/package=testthat) - essential for [testing your package](/resources/test-your-code.qmd).
 
 But, if you install 
 
