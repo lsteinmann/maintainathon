@@ -100,7 +100,7 @@ If you don't have them already, this is obviously your first step in a glorious 
 The first thing to think about is names (and file names). [Code Style Guides](https://r-pkgs.org/code.html#code-style) can give you a rough idea. But there are a few important rules for the structure of your package directory that you need to stick to. The most important one is: 
 
 **All your functions are placed in `*.R` files in a directory called `R`.**
-Stick to simple file names without spaces and special characters. One file should contain one function (or class), or a group of (very) related functions. (Many packages also use a `utility` or `helper` file for functions that will not be documented and are just used internally in the package.)
+Stick to simple file names without spaces and special characters. One file should contain one function (or class), or a group of (very) related functions. (Many packages also use a `utility.R` or `helper.R` file for functions that will not be documented and are just used internally in the package.)
 Read ["Organise functions into files"](https://r-pkgs.org/code.html#sec-code-organising) if you want to tackle that task. (It's short!)
 
 And make it easy for yourself by doing this when you start on a new function: 
@@ -141,11 +141,11 @@ usethis::use_test("revolutionary_new_mean")
 Check out our [resource page about writing tests](/resources/test-your-code.qmd), and the chapter in [R Packages](https://r-pkgs.org/testing-basics.html).
 Your submission to CRAN will fail if your tests do not succeed on the CRAN server. If you test using data from your package, you need to make sure it is loaded correctly. If your tests need external resources, you cannot run them on CRAN. Be aware of `testthat::skip_on_cran()` for tests that would never succeed on CRAN. 
 
-(That being said, it is still recommended you write your tests in a CRAN compatible way. You can research about 'mocking' API calls and responses for your test suite, and about how to add specific files for your tests, if you e.g. need to import a csv in the test suite. As all of this works fine of your personal computer, the first step is to [automate testing on someone elses computet](/resources/set-up-continuous-integration.qmd).)
+(That being said, it is still recommended you write your tests in a CRAN compatible way. You can research about 'mocking' API calls and responses for your test suite, and about how to add specific files for your tests, if you e.g. need to import a `csv` in the test suite. As all of this works fine on your personal computer, the first step is to [automate testing on someone elses computer](/resources/set-up-continuous-integration.qmd).)
 
 
 ### Do the R-CMD-Check 
-You can run an 'R-CMD-Check', which sees if your package conforms to the guidelines. In RStudio, you would find under 'Build' > 'Check Package'. Or you can run: 
+You can run an 'R-CMD-Check', which checks if your package conforms to the guidelines. In RStudio, you would find under 'Build' > 'Check Package'. Or you can run: 
 
 ```r
 rcmdcheck::rcmdcheck(args = "--as-cran")
