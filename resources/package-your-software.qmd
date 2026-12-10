@@ -75,10 +75,7 @@ Either way, the process to publish your data on PyPI or TestPyPI is straightforw
 
 # Package your R software (CRAN)
 
-Have you written some useful functions during one of your analyses? Do you think others might benefit from the fruits of your pai...labour? Do you love to stick to the rules? Well, then submitting a package to CRAN is just what you need for this maintainathon. (We will not pretend that you package can get published within the timeframe of the maintainathon, as CRAN takes some time to review even the most perfect submissions - but what you can do is take the first steps to make that possible!)
-
-
-Anyway!
+Have you written some useful functions during one of your analyses? Do you think others might benefit from the fruits of your pai...labour? Do you love to stick to the rules? Well, then submitting a package to CRAN is just what you need for this maintainathon. [CRAN](https://cran.r-project.org/) is the central package repository and distribution platform for R (and R packages). (We will not pretend that you package can get published within the timeframe of the maintainathon, as CRAN takes some time to review even the most perfect submissions - but what you can do is take the first steps to make that possible!)
 
 Usually, we would recommend that you read [**the** book](https://r-pkgs.org/) about writing and publishing R packages, or CRANs own ["Writing R Extensions"](https://cran.r-project.org/doc/manuals/r-release/R-exts.html) guide. But we also know that you don't have time, and the maintainathon is all about achieving something in one week. Thus, we focus on the essentials and suggest some smaller tasks to tackle! 
 
