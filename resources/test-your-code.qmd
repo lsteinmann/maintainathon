@@ -16,7 +16,7 @@ Here are some useful resources for learning how tests can benefit you, and how t
 - The package [testthat in R](https://testthat.r-lib.org/) and how to [use it in package development](https://r-pkgs.org/testing-basics.html).
 - [Getting Started With Testing in Python](https://realpython.com/python-testing/)
 
-Be sure to also check the resources about [Continuous Integration](https://md.archaeo.dev/zQnT2XfxSD-FTqsPzxF7Xw?both#Setup-CI) to see how you can automate your tests (and test your code on multiple operating systems)!
+Be sure to also check the resources about [Continuous Integration](/resources/set-up-continuous-integration.qmd) to see how you can automate your tests (and test your code on multiple operating systems)!
 
 Adding more tests is a great thing to do in a maintainathon! We invite you to follow this great example:
 
