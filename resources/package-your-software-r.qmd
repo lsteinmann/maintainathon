@@ -4,13 +4,11 @@ description: "Set-up your project for distribution on CRAN (R)."
 categories: [Preserve and release]
 ---
 
-## Package your R software (CRAN)
-
 Have you written some useful functions during one of your analyses? Do you think others might benefit from the fruits of your pai...labour? Do you love to stick to the rules? Well, then submitting a package to CRAN is just what you need for this maintainathon. [CRAN](https://cran.r-project.org/) is the central package repository and distribution platform for R (and R packages). (We will not pretend that you package can get published within the timeframe of the maintainathon, as CRAN takes some time to review even the most perfect submissions - but what you can do is take the first steps to make that possible!)
 
 Usually, we would recommend that you read [**the** book](https://r-pkgs.org/) about writing and publishing R packages, CRAN's own ["Writing R Extensions"](https://cran.r-project.org/doc/manuals/r-release/R-exts.html) guide, or Lluís Revilla and Heather Turner's [excellent R task view](https://cran.r-project.org/web/views/PackageDevelopment.html). But we also know that you don't have time, and the maintainathon is all about achieving something in one week. Thus, we focus on the essentials and suggest some smaller tasks to tackle! 
 
-### Packages designed to help you package your package
+## Packages designed to help you package your package
 
 There are some R-packages that you should be aware of, that help you immensely in publishing your own. Notably, those are available on CRAN:
 
@@ -26,7 +24,7 @@ you should have all of those covered already!
 
 If you don't have them already, this is obviously your first step in a glorious direction. Other than that, developing in RStudio makes the process a lot easier. 
 
-### Bring your files and folders into the correct directory structure. 
+## Bring your files and folders into the correct directory structure. 
 
 The first thing to think about is names (and file names). [Code Style Guides](https://r-pkgs.org/code.html#code-style) can give you a rough idea. But there are a few important rules for the structure of your package directory that you need to stick to. The most important one is: 
 
@@ -63,7 +61,8 @@ A small thing to be aware of:
 CRAN expects most things to only contain ASCII characters. You can set up your package to work with [UTF-8](https://r-pkgs.org/data.html#sec-data-non-ascii), which can be important for data, but be aware of proper encoding (and also specifying that encoding), if you wish to submit. Check files in advance. 
 
 
-### Set up tests with testthat!
+## Set up tests with testthat!
+
 ```r
 usethis::use_testthat()
 usethis::use_test("revolutionary_new_mean")
@@ -75,7 +74,8 @@ Your submission to CRAN will fail if your tests do not succeed on the CRAN serve
 (That being said, it is still recommended you write your tests in a CRAN compatible way. You can research about 'mocking' API calls and responses for your test suite, and about how to add specific files for your tests, if you e.g. need to import a `csv` in the test suite. As all of this works fine on your personal computer, the first step is to [automate testing on someone elses computer](/resources/set-up-continuous-integration.qmd).)
 
 
-### Do the R-CMD-Check 
+## Do the R-CMD-Check 
+
 You can run an 'R-CMD-Check', which checks if your package conforms to the guidelines. In RStudio, you would find under 'Build' > 'Check Package'. Or you can run: 
 
 ```r
@@ -98,7 +98,8 @@ See also: [Set up continuous integration](/resources/set-up-continuous-integrati
 
 Obviously, if you want to submit to CRAN, you need to fix all the issues the R CMD Check will tell you about. 
 
-### Clean up your DESCRIPTION file!
+## Clean up your DESCRIPTION file!
+
 This is a small but important task: Your package needs a `DESCRIPTION` file! CRAN has strict requirements on how it should be formatted. If you don't have a file already, `usethis` will give you a good start. 
 ```r 
 usethis::use_description()
@@ -106,16 +107,17 @@ usethis::use_description()
 Otherwise we recommend reading [DESCRIPTION from R Packages](https://r-pkgs.org/description.html). The essentials are also listed in the [CRAN Submission Checklist](https://cran.r-project.org/web//packages//submission_checklist.html).
 
 
-### Document all your functions and data!
+## Document all your functions and data!
+
 Submitting you package to CRAN means that you want many other people to use it. Make it easy for them, by `devtools::document()`ing you package! All the 'man pages' are automatically documented from your inline documentation, if you use `roxygen2`. Check out [Function documentation from R Packages (2e)](https://r-pkgs.org/man.html), and our own resource page on [comprehensive documentation](/resources/write-comprehensive-documentation.qmd). 
 
 Consider adding a [Vignette](https://r-pkgs.org/vignettes.html) as a user guide on how to work with your package. 
 
-### Last but absolutely not least
+## Last but absolutely not least
 
 Go through the [CRAN Submission Checklist](https://cran.r-project.org/web//packages//submission_checklist.html), and see what we missed here. 
 
-### Done all of that already...?
+## Done all of that already...?
 
 Check again. 
 

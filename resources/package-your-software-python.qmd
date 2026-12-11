@@ -4,11 +4,9 @@ description: "Set-up your project for distribution on PyPI (Python)."
 categories: [Preserve and release]
 ---
 
-## Package your Python software (PyPI)
-
 While publishing a Python package on the Python Package Index is not in itself a difficult task, the process has many steps and it has been described in detail here. We will limit ourselves to describing the process in broad strokes, but see the great [PyOpenSci tutorial](https://www.pyopensci.org/python-package-guide/tutorials/create-python-package.html) for a much more comprehensive guide. This is certainly not the only way to set up your project for publication, and more customizability can be obtained by reading more about project management software such as [Hatch](https://hatch.pypa.io/), which can interact with other tools mentioned in other pages of this website, such as [`sphinx`](https://sslarch.github.io/maintainathon/resources/write-comprehensive-documentation.html#comprehensive-documentation-in-python) or [`pytest`](./test-your-code.qmd).
 
-### What is a Python package?
+## What is a Python package?
 
 Python is a high-level general-purpose programming language that comes with a lot of utilities that allow you to write basic scripts. However, Python alone is quite barebones when it comes to the functions that it provides. In almost every case, when you want to develop software in Python, you need to use add-ons that complement the basic Python commands and functions. These add-ons are known as packages, and they can be added to your script from within your shell. 
 
@@ -30,7 +28,7 @@ In addition to the scripts, a Python package will often come with some other com
 -   [a license](./add-a-license.qmd)
 -   additional infrastructural tools such as [continuous integration](./set-up-continuous-integration.qmd)
 
-### Setting up a Python package
+## Setting up a Python package
 
 A Python package is generally set-up with a structure as follows (note that this is not the only possible structure -- but it's a common one):
 
@@ -54,11 +52,11 @@ copier copy gh:pyopensci/pyos-package-template .
 ```
 in your terminal and following the prompts. Then, you can fill the dedicated folders with your code, tests, and documentations. For a full lesson on how to set-up a package using this template, we refer you again to the tutorial by [PyOpenSci](https://www.pyopensci.org/python-package-guide/tutorials/create-python-package.html). Then, you can use Hatch to start a development environment, run tests of your package, and generate distribution files (see below).
 
-### Metadata
+## Metadata
 
 The file `pyproject.toml` contains the project metadata. This may include the package's name, its authors, what version is currently developed, as well as information concerning the package's license, URLs related to the project, and information about other resources that the package is dependent on. For example, if your package was developed with Python 3.9 and never tested for any later version, this is precious information for whoever happens to use your package. Additionally, you can add information about the status of tests, dependencies, and even the general field in which the package was developed. 
 
-### Publishing on PyPI (using Hatch)
+## Publishing on PyPI
 
 Once your library has been tested locally and you are ready to put it out in the open, you can publish it on PyPI, which is an open registry that distributes millions of packages. While this is not necessary (anyone can run your package by simply copying and pasting your code into their own folder, if they so wish), it is the best way to make your software available broadly. Additionally, it helps you maintain the code by following a stricter publication protocol. 
 
