@@ -1,12 +1,12 @@
 ---
-title: "Package your Software: Python and R"
-description: "Set-up your project for distribution on PyPI (Python) or CRAN (R)."
+title: "Package your Software: Python"
+description: "Set-up your project for distribution on PyPI (Python)."
 categories: [Preserve and release]
 ---
 
 ## Package your Python software (PyPI)
 
-While publishing a Python package on the Python Package Index is not in itself a difficult task, the process has many steps and it has been described in detail here. We will limit ourselves to describing the process in broad strokes, but see the great [PyOpenSci tutorial](https://www.pyopensci.org/python-package-guide/tutorials/create-python-package.html) and Lluís Revilla and Heather Turner's [excellent R task view](https://cran.r-project.org/web/views/PackageDevelopment.html) for much more comprehensive guides. This is certainly not the only way to set up your project for publication, and more customizability can be obtained by reading more about project management software such as [Hatch](https://hatch.pypa.io/), which can interact with other tools mentioned in other pages of this website, such as [`sphinx`](https://sslarch.github.io/maintainathon/resources/write-comprehensive-documentation.html#comprehensive-documentation-in-python) or [`pytest`](./test-your-code.qmd).
+While publishing a Python package on the Python Package Index is not in itself a difficult task, the process has many steps and it has been described in detail here. We will limit ourselves to describing the process in broad strokes, but see the great [PyOpenSci tutorial](https://www.pyopensci.org/python-package-guide/tutorials/create-python-package.html) for a much more comprehensive guide. This is certainly not the only way to set up your project for publication, and more customizability can be obtained by reading more about project management software such as [Hatch](https://hatch.pypa.io/), which can interact with other tools mentioned in other pages of this website, such as [`sphinx`](https://sslarch.github.io/maintainathon/resources/write-comprehensive-documentation.html#comprehensive-documentation-in-python) or [`pytest`](./test-your-code.qmd).
 
 ### What is a Python package?
 
