@@ -29,6 +29,9 @@ Adding more tests is a great thing to do in a maintainathon! We invite you to fo
 
 What do we mean by this? Let's say you developed a revolutionary new function that calculates the mean of some numbers, in R:
 
+:::{.panel-tabset group="language"}
+## R
+
 ```r
 revolutionary_new_mean <- function(x) {
   sum <- sum(x)
@@ -40,7 +43,19 @@ revolutionary_new_mean <- function(x) {
 }
 ```
 
+## Python
+```python
+def revolutionary_new_mean(x):
+  sum = sum(x)
+  n = len(x)
+  result = sum/n
+  return result
+```
+:::
 Think about what you want this result to be, and how your function could fail, and then see if it does or not:
+
+:::{.panel-tabset group="language"}
+## R
 
 ```r
 test_that("revolutionary_new_mean returns the correct mean for numeric vectors", {
@@ -63,7 +78,26 @@ test_that("revolutionary_new_mean handles non-numeric vectors", {
 })
 ```
 
-Done! We now wrote two *unit tests* (even though one of them will fail miserably).
+## Python
+```python
+def test_new_mean_integers():
+  # test that the mean of this vector should be (17 + 8 + 6 + 9)/4 = 40/4 = 10
+  test_vector = [17, 8, 6, 9]  
+  assert revolutionary_new_mean(test_vector) == 10
+  
+def test_new_mean_decimal():
+  # test handling of decimals (expected mean = 10.5)
+  test_vector_2 = [17.5, 8.5, 6.5, 9.5] 
+  assert revolutionary_new_mean(test_vector_2) == 10.5
+
+def test_new_mean_strings():
+  # test handling of strings (it should fail)
+  test_vector_3 = ["cake", "cheese"]
+  assert revolutionary_new_mean(test_vector_3) == 'fail'
+```
+:::
+
+Done! We now wrote two *unit tests* (even though one of them will fail miserably). Note that to run these on Python, you need to run `pytest fileWithTests.py`. 
 
 ## Further reading
 
