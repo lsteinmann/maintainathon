@@ -44,8 +44,9 @@ Make it easy for yourself:
 ```r 
 usethis::use_data_raw("my_trowel_data")
 ```
-Document how you import and process your data before publication, as well as the [file](https://r-pkgs.org/data.html#sec-data-extdata). 
-You can produce the finished `*.rda` files, which is the data format used in packages, directly from an R object in your workspace: 
+This will create a new file in the appropriate directory of your package, where you can load your 'raw' data from e.g. a *csv*-file and process it to be more R-friendly. You can set the appropriate column classes, and add attributes for sources and metadata. We recommend you read the [Raw data file](https://r-pkgs.org/data.html#sec-data-extdata)-section of "R-Packages (2e)" for this. 
+
+From here (or elsewhere), you can then can produce the finished `*.rda` files, which is the data format used in packages, directly from an R object in your workspace: 
 
 ```r 
 my_trowel_data <- data.frame(
