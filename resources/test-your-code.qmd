@@ -29,7 +29,7 @@ Adding more tests is a great thing to do in a maintainathon! We invite you to fo
 
 What do we mean by this? Let's say you developed a revolutionary new function that calculates the mean of some numbers, in R:
 
-:::{.panel-tabset group="language"}
+:::{.panel-tabset}
 ## R
 
 ```r
@@ -54,7 +54,7 @@ def revolutionary_new_mean(x):
 :::
 Think about what you want this result to be, and how your function could fail, and then see if it does or not:
 
-:::{.panel-tabset group="language"}
+:::{.panel-tabset}
 ## R
 
 ```r

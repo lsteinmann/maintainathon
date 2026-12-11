@@ -44,3 +44,12 @@ main .callout .callout-title-container {
 main .callout .callout-header,
 main .callout.callout-style-simple .callout-header { padding: 6px 0 6px 16px; background: transparent !important; }
 main .callout .callout-body { padding-left: 16px; }
+
+// Tabsets keep the height of their tallest pane
+.panel-tabset .tab-content { display: grid; }
+.panel-tabset .tab-content > .tab-pane {
+  display: block !important;
+  grid-area: 1 / 1;
+  visibility: hidden;
+}
+.panel-tabset .tab-content > .tab-pane.active { visibility: visible; }
