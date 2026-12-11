@@ -12,6 +12,7 @@ listing:
   type: grid
   categories: true
   sort: order
+  page-size: 100
   fields: [title, description, categories]
 ---
 
