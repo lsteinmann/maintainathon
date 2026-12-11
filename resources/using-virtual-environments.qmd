@@ -1,0 +1,20 @@
+---
+title: "Using virtual environments"
+description: "How to set up and use virtual environments."
+categories: [Technical]
+---
+
+Opening paragraph that says what the topic is and why it matters when you maintain archaeological software.
+
+A second paragraph that tells the reader what to do first.
+
+<!-- When working with Python it is good practice to work in a virtual environment; this is a "sandbox" built in your computer in which you can install a version of Python which along with all the useful packages; the advantage of using a virtual environment is that you can use different versions of Python and of each package for  different projects. -->
+
+## A heading for the main task
+
+1. First action.
+2. Second action.
+
+## Further reading
+
+- [Descriptive link text](https://example.org/permalink)
